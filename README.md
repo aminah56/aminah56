@@ -89,7 +89,6 @@ Transport booking app with graph-based route optimization and unit tests.
 
 AI/ML Hackathon participant · Coding Spree competitor · Pixel Pioneer graphic design volunteer
 
-🏎️ Formula 1 follower · 🍰 occasional baker
 
 <div align="center">
 
